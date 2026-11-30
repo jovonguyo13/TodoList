@@ -210,7 +210,7 @@ export default function HomeScreen() {
         keyExtractor={(item) => item.id}
         style={styles.list}
         ListEmptyComponent={
-          <Text style={styles.emptyText}>No tasks found. Add one above!</Text>
+          <Text style={styles.emptyText}>All clear! No tasks here.</Text>
         }
         renderItem={({ item }) => (
           <View style={styles.taskItem}>
