@@ -308,7 +308,7 @@ const styles = StyleSheet.create({
   selectedDateText: { color: "#007AFF", marginBottom: 15, fontWeight: "600" },
   filterContainer: { flexDirection: "row", marginBottom: 15, gap: 10 },
   filterBtn: { paddingVertical: 8, paddingHorizontal: 15, borderRadius: 20, backgroundColor: "#e0e0e0" },
-  filterBtnActive: { backgroundColor: "#007AFF" },
+  filterBtnActive: { backgroundColor: "#8e44ad" },
   filterText: { color: "#555", fontWeight: "600" },
   filterTextActive: { color: "#fff" },
   list: { flex: 1 },
