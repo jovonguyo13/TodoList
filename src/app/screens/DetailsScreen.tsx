@@ -53,7 +53,7 @@ const styles = StyleSheet.create({
   label: { fontSize: 12, color: "#888", textTransform: "uppercase", fontWeight: "bold", marginBottom: 4 },
   value: { fontSize: 18, color: "#333", fontWeight: "500" },
   backButton: {
-    backgroundColor: "#333",
+    backgroundColor: "#555",
     padding: 15,
     borderRadius: 12,
     alignItems: "center",
