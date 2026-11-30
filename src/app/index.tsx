@@ -1,43 +1,53 @@
-import { NavigationContainer } from "@react-navigation/native";
-import { createNativeStackNavigator } from "@react-navigation/native-stack";
+import { useRouter } from "expo-router";
+import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
-import CatalogScreen from "./screens/CatalogScreen";
-import DetailsScreen from "./screens/DetailsScreen";
-import HomeScreen from "./screens/HomeScreen";
+export default function HomeScreen() {
+  const router = useRouter();
 
-const Stack = createNativeStackNavigator();
-
-export default function App() {
   return (
-    <NavigationContainer>
-      <Stack.Navigator
-        initialRouteName="Home"
-        screenOptions={{
-          headerStyle: { backgroundColor: "#007AFF" },
-          headerTintColor: "#fff",
-        }}
+    <View style={styles.container}>
+      <Text style={styles.title}>Welcome to TodoApp</Text>
+
+      <TouchableOpacity
+        style={styles.button}
+        onPress={() => router.push("/screens/CatalogScreen")}
       >
-        {/* @ts-ignore */}
-        <Stack.Screen
-          name="Home"
-          component={HomeScreen}
-          options={{ title: "Welcome" }}
-        />
+        <Text style={styles.buttonText}>Go to Catalog</Text>
+      </TouchableOpacity>
 
-        {/* @ts-ignore */}
-        <Stack.Screen
-          name="Catalog"
-          component={CatalogScreen}
-          options={{ title: "Movie Catalog" }}
-        />
-
-        {/* @ts-ignore */}
-        <Stack.Screen
-          name="Details"
-          component={DetailsScreen}
-          options={{ title: "Movie Details" }}
-        />
-      </Stack.Navigator>
-    </NavigationContainer>
+      <TouchableOpacity
+        style={styles.button}
+        onPress={() => router.push("/screens/DetailsScreen")}
+      >
+        <Text style={styles.buttonText}>Go to Details</Text>
+      </TouchableOpacity>
+    </View>
   );
 }
+
+const styles = StyleSheet.create({
+  container: {
+    flex: 1,
+    justifyContent: "center",
+    alignItems: "center",
+    backgroundColor: "#fff",
+  },
+  title: {
+    fontSize: 24,
+    fontWeight: "bold",
+    marginBottom: 20,
+  },
+  button: {
+    backgroundColor: "#007AFF",
+    padding: 15,
+    borderRadius: 8,
+    marginVertical: 10,
+    width: "80%",
+    alignItems: "center",
+  },
+  buttonText: {
+    color: "#fff",
+    fontSize: 16,
+    fontWeight: "600",
+  },
+});
