@@ -243,7 +243,7 @@ export default function HomeScreen() {
                 <Text style={styles.detailsBtn}>View</Text>
               </TouchableOpacity>
               <TouchableOpacity onPress={() => deleteTask(item.id)}>
-                <Text style={styles.deleteBtn}>X</Text>
+                <Text style={styles.deleteBtn}>Del</Text>
               </TouchableOpacity>
             </View>
           </View>
