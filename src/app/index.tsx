@@ -134,7 +134,7 @@ export default function HomeScreen() {
       behavior={Platform.OS === "ios" ? "padding" : "height"}
     >
       <View style={styles.headerContainer}>
-        <Text style={styles.title}>My Todo List</Text>
+        <Text style={styles.title}>My Daily Tasks</Text>
         <Text style={styles.subtitle}>
           {tasks.filter((t) => !t.completed).length} tasks remaining
         </Text>
