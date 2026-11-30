@@ -1,75 +1,31 @@
 import { useRouter } from "expo-router";
-import {
-    FlatList,
-    StyleSheet,
-    Text,
-    TouchableOpacity,
-    View,
-} from "react-native";
-
-const MOVIES = [
-  {
-    id: "1",
-    title: "Inception",
-    price: "$12.99",
-    description:
-      "A thief who steals corporate secrets through dream-sharing technology.",
-  },
-  {
-    id: "2",
-    title: "The Matrix",
-    price: "$9.99",
-    description:
-      "A computer hacker learns about the true nature of his reality.",
-  },
-  {
-    id: "3",
-    title: "Interstellar",
-    price: "$14.99",
-    description: "A team of explorers travel through a wormhole in space.",
-  },
-];
+import { StyleSheet, Text, TouchableOpacity, View } from "react-native";
 
 export default function CatalogScreen() {
   const router = useRouter();
 
   return (
     <View style={styles.container}>
-      <FlatList
-        data={MOVIES}
-        keyExtractor={(item) => item.id}
-        renderItem={({ item }) => (
-          <TouchableOpacity
-            style={styles.item}
-            onPress={() =>
-              router.push({
-                pathname: "/screens/DetailsScreen",
-                params: {
-                  title: item.title,
-                  price: item.price,
-                  description: item.description,
-                },
-              })
-            }
-          >
-            <Text style={styles.itemTitle}>{item.title}</Text>
-            <Text style={styles.itemPrice}>{item.price}</Text>
-          </TouchableOpacity>
-        )}
-      />
+      <Text style={styles.title}>About This App</Text>
+      <Text style={styles.text}>
+        This is a functional Todo List built with React Native and Expo Router.
+        You can add tasks, mark them as complete, and view their details!
+      </Text>
+
+      <TouchableOpacity
+        style={styles.button}
+        onPress={() => router.back()}
+      >
+        <Text style={styles.buttonText}>Go Back</Text>
+      </TouchableOpacity>
     </View>
   );
 }
 
 const styles = StyleSheet.create({
-  container: { flex: 1, backgroundColor: "#fff", padding: 10 },
-  item: {
-    padding: 15,
-    borderBottomWidth: 1,
-    borderBottomColor: "#eee",
-    flexDirection: "row",
-    justifyContent: "space-between",
-  },
-  itemTitle: { fontSize: 18, fontWeight: "bold" },
-  itemPrice: { fontSize: 16, color: "#007AFF" },
+  container: { flex: 1, backgroundColor: "#fff", padding: 20, justifyContent: "center" },
+  title: { fontSize: 28, fontWeight: "bold", marginBottom: 20, textAlign: "center" },
+  text: { fontSize: 16, color: "#333", lineHeight: 24, marginBottom: 30, textAlign: "center" },
+  button: { backgroundColor: "#007AFF", padding: 15, borderRadius: 8, alignItems: "center" },
+  buttonText: { color: "#fff", fontSize: 18, fontWeight: "bold" },
 });
