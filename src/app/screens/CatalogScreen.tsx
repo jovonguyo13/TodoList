@@ -6,16 +6,12 @@ export default function CatalogScreen() {
 
   return (
     <View style={styles.container}>
-      <Text style={styles.title}>About This App</Text>
+      <Text style={styles.title}>About</Text>
       <Text style={styles.text}>
-        This is a functional Todo List built with React Native and Expo Router.
-        You can add tasks, mark them as complete, and view their details!
+        This is a fully functional Todo App. It uses AsyncStorage to save your tasks so they don't disappear when you close the app. You can add, edit, delete, and filter tasks!
       </Text>
 
-      <TouchableOpacity
-        style={styles.button}
-        onPress={() => router.back()}
-      >
+      <TouchableOpacity style={styles.button} onPress={() => router.back()}>
         <Text style={styles.buttonText}>Go Back</Text>
       </TouchableOpacity>
     </View>
