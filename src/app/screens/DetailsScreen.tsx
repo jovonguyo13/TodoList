@@ -8,7 +8,7 @@ export default function DetailsScreen() {
   return (
     <View style={styles.container}>
       <View style={styles.card}>
-        <Text style={styles.header}>Task Details</Text>
+        <Text style={styles.header}>Viewing Task</Text>
         
         <View style={styles.row}>
           <Text style={styles.label}>Task:</Text>
