@@ -298,7 +298,7 @@ const styles = StyleSheet.create({
   },
   dateBtn: { padding: 15, justifyContent: "center", backgroundColor: "#fff", marginLeft: 10, borderRadius: 8, borderWidth: 1, borderColor: "#ddd" },
   addButton: {
-    backgroundColor: "#007AFF",
+    backgroundColor: "#00ff2a",
     padding: 15,
     borderRadius: 8,
     marginLeft: 10,
