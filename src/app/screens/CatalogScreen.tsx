@@ -8,7 +8,7 @@ export default function CatalogScreen() {
     <View style={styles.container}>
       <Text style={styles.title}>About</Text>
       <Text style={styles.text}>
-        This is a fully functional Todo App. It uses AsyncStorage to save your tasks so they don't disappear when you close the app. You can add, edit, delete, and filter tasks!
+        This is a fully functional Todo App. It uses AsyncStorage to save your tasks so they don't disappear when you close the app. You can add, edit, delete, and filter tasks! Built with React Native.
       </Text>
 
       <TouchableOpacity style={styles.button} onPress={() => router.back()}>
