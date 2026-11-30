@@ -135,6 +135,7 @@ export default function HomeScreen() {
     >
       <View style={styles.headerContainer}>
         <Text style={styles.title}>My Daily Tasks</Text>
+        <Text style={{ fontSize: 16, color: '#666', marginBottom: 5 }}>Manage your day efficiently.</Text>
         <Text style={styles.subtitle}>
           {tasks.filter((t) => !t.completed).length} tasks remaining
         </Text>
