@@ -268,7 +268,7 @@ export default function HomeScreen() {
                 <Text>Cancel</Text>
               </TouchableOpacity>
               <TouchableOpacity
-                style={[styles.modalBtn, { backgroundColor: "#007AFF" }]}
+                style={[styles.modalBtn, { backgroundColor: "#e67e22" }]}
                 onPress={saveEditedTask}
               >
                 <Text style={{ color: "#fff" }}>Save</Text>
